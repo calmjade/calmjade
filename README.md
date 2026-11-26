@@ -1,9 +1,8 @@
 # 你好，我是曹杰（calmjade）👋
 
-**全栈开发工程师** · 5 年+ 一线研发与前端架构经验（2026.05 起全面转型全栈）
-毕业于 **聊城大学 · 软件工程专业**
+**全栈开发工程师** · 5 年+ 一线全栈研发与架构经验 · 软件工程专业本科
 
-🌐 **个人主页与作品集**：[https://calmjade.cn](https://calmjade.cn) ｜ 📧 **邮箱**：`calmjade@foxmail.com` ｜ 🔗 **Gitee**：[jiejie12315](https://gitee.com/jiejie12315)
+🌐 **个人主页与作品集**：[https://calmjade.cn](https://calmjade.cn) ｜ 📧 **邮箱**：`calmjade@foxmail.com`
 
 ---
 

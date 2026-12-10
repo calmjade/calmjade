@@ -19,7 +19,7 @@
 | 类别 | 项目 | 核心技术栈 | 线上体验 / 文档 |
 | :--- | :--- | :--- | :--- |
 | **作品门户** | [portfolio](https://github.com/calmjade/portfolio) | Nuxt 4 · Nuxt UI · Nuxt Content · Tailwind CSS | [calmjade.cn](https://calmjade.cn) |
-| **核心产品** | 油养记 Fuelcare | UniApp (Vue 3) · Spring Boot 3.5 · Flyway · MySQL 8 | [fuelcare.cloud](https://fuelcare.cloud) |
+| **核心产品** | 油养记 Fuelcare | UniApp (Vue 3) · Spring Boot 3.5 · Flyway · MySQL 8 | [calmjade.cn/fuelcare/](https://calmjade.cn/fuelcare/) |
 | **开源 MCP** | [db-readonly-mcp](https://github.com/calmjade/db-readonly-mcp) | TypeScript · MCP SDK · SQLite / MySQL / PostgreSQL · SQL 沙箱 | — |
 | **开源定点库** | [decimal-bigint](https://github.com/calmjade/decimal-bigint) | 零依赖原生 `BigInt` · Java `BigDecimal` 319 黄金向量对拍 · VitePress | [calmjade.cn/decimal-docs/](https://calmjade.cn/decimal-docs/) |
 | **全栈 BI** | [datastation-lite](https://github.com/calmjade/datastation-lite) | Vue 3 · Element Plus · ECharts · Java 17 · Spring Boot 3.5 · H2 | [calmjade.cn/datastation/](https://calmjade.cn/datastation/) |
